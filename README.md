@@ -29,7 +29,7 @@ The **frontend** (developed using **Next.js**) provides a fast, modern, and inte
 - View visitor engagement metrics  
 
 ### 👥 Customer *(Your Responsibility)*
-> The **Customer module** was fully designed and implemented by **Nitai Chandra Das**.  
+> The **Customer module** was fully designed and implemented by **Saikot Kundu**.  
 > It enables users to browse exhibitions, register as attendees, interact with exhibitors, and provide feedback.
 
 ---
